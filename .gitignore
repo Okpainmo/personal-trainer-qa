@@ -2,8 +2,6 @@
 node_modules/
 
 # Environment / secrets
-.env
-.env.local
 
 # Newman / test output (keep curated reports, ignore raw run artifacts)
 newman/
@@ -13,7 +11,6 @@ reports/latest-newman-report.json
 .DS_Store
 Thumbs.db
 .idea/
-.vscode/
 
 # Logs
 *.log
@@ -27,3 +24,8 @@ postman/CREDS.txt
 postman/staging.postman_environment.json
 # Raw per-run newman artifacts
 reports/*-newman-report.json
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat

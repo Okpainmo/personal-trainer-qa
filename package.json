@@ -5,20 +5,17 @@
   "main": "index.js",
   "scripts": {
     "test": "pnpm test:regression",
-
     "test:regression": "tsx scripts/run-newman.ts full latest-newman-report source",
     "test:folder": "tsx scripts/run-newman.ts folder",
-
-    "test:smoke": "tsx scripts/run-newman.ts folder \"15 — Health & Root\" smoke-newman-report source",
-    "test:auth": "tsx scripts/run-newman.ts folder \"0 — Auth\" auth-newman-report source",
-    "test:trainers": "tsx scripts/run-newman.ts folder \"1 — GET /trainers\" trainers-newman-report source",
-    "test:create-trainer": "tsx scripts/run-newman.ts folder \"2 — POST /trainers (Create Trainer)\" create-trainer-newman-report source",
-    "test:trainer-profile": "tsx scripts/run-newman.ts folder \"3 — GET /trainers/:id\" trainer-profile-newman-report source",
-    "test:bookings": "tsx scripts/run-newman.ts folder \"8 — Bookings\" bookings-newman-report source",
-    "test:sessions": "tsx scripts/run-newman.ts folder \"10 — Sessions\" sessions-newman-report source",
-    "test:admin": "tsx scripts/run-newman.ts folder \"12 — Admin\" admin-newman-report source",
-    "test:subscriptions": "tsx scripts/run-newman.ts folder \"22 — Subscriptions\" subscriptions-newman-report source",
-
+    "test:smoke": "tsx scripts/run-newman.ts folder \"15 \u2014 Health & Root\" smoke-newman-report source",
+    "test:auth": "tsx scripts/run-newman.ts folder \"0 \u2014 Auth\" auth-newman-report source",
+    "test:trainers": "tsx scripts/run-newman.ts folder \"1 \u2014 GET /trainers\" trainers-newman-report source",
+    "test:create-trainer": "tsx scripts/run-newman.ts folder \"2 \u2014 POST /trainers (Create Trainer)\" create-trainer-newman-report source",
+    "test:trainer-profile": "tsx scripts/run-newman.ts folder \"3 \u2014 GET /trainers/:id\" trainer-profile-newman-report source",
+    "test:bookings": "tsx scripts/run-newman.ts folder \"8 \u2014 Bookings\" bookings-newman-report source",
+    "test:sessions": "tsx scripts/run-newman.ts folder \"10 \u2014 Sessions\" sessions-newman-report source",
+    "test:admin": "tsx scripts/run-newman.ts folder \"12 \u2014 Admin\" admin-newman-report source",
+    "test:subscriptions": "tsx scripts/run-newman.ts folder \"22 \u2014 Subscriptions\" subscriptions-newman-report source",
     "test:chain": "tsx scripts/run-newman.ts full chain-newman-report chain",
     "test:chain:smoke": "tsx scripts/run-newman.ts folder \"00 - Smoke and Public Checks\" chain-smoke-newman-report chain",
     "test:chain:admin-trainer": "tsx scripts/run-newman.ts folder \"01 - Admin Trainer Management Chain\" chain-admin-trainer-newman-report chain",
@@ -29,13 +26,10 @@
     "test:chain:subscription": "tsx scripts/run-newman.ts folder \"06 - Subscription Access Chain\" chain-subscription-newman-report chain",
     "test:chain:non-subscribed": "tsx scripts/run-newman.ts folder \"07 - Non-Subscribed Access Restriction Chain\" chain-non-subscribed-newman-report chain",
     "test:chain:negative": "tsx scripts/run-newman.ts folder \"99 - Negative and Security Regression\" chain-negative-newman-report chain",
-
-    "build:chain-collection": "tsx scripts/generate-chain-collection.ts",
-
+    "build:chain-collection": "node init && tsx scripts/generate-chain-collection.ts",
     "summarize:report": "tsx scripts/summarize-newman-report.ts",
     "aggregate:reports": "tsx scripts/aggregate-newman-summaries.ts",
     "triage:reports": "tsx scripts/triage-newman-failures.ts",
-
     "report:all": "tsx scripts/run-and-report.ts"
   },
   "keywords": [],
