@@ -26,7 +26,7 @@
     "test:chain:subscription": "tsx scripts/run-newman.ts folder \"06 - Subscription Access Chain\" chain-subscription-newman-report chain",
     "test:chain:non-subscribed": "tsx scripts/run-newman.ts folder \"07 - Non-Subscribed Access Restriction Chain\" chain-non-subscribed-newman-report chain",
     "test:chain:negative": "tsx scripts/run-newman.ts folder \"99 - Negative and Security Regression\" chain-negative-newman-report chain",
-    "build:chain-collection": "node init && tsx scripts/generate-chain-collection.ts",
+    "build:chain-collection": "node initiate && tsx scripts/generate-chain-collection.ts",
     "summarize:report": "tsx scripts/summarize-newman-report.ts",
     "aggregate:reports": "tsx scripts/aggregate-newman-summaries.ts",
     "triage:reports": "tsx scripts/triage-newman-failures.ts",
